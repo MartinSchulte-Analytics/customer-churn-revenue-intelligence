@@ -1,5 +1,7 @@
 # Kundenabwanderung und Umsatzrisiken im Telekommunikationsmarkt
 
+[Management Summary](reports/Management-Summary.md) · [Dashboard-Vorschau](dashboard/Kundenbindung.svg) · [Kundendauer](reports/kundendauer.md) · [Rückgewinnung](reports/rueckgewinnung.md)
+
 **Welche Kundengruppe sollte der Vertrieb für einen ersten Kundenbindungstest auswählen?**
 
 Von 7.043 Kunden sind 1.869 als abgewandert gekennzeichnet (26,54 %). Auf monatlich kündbare Verträge entfallen 1.655 dieser Fälle (88,55 %). Diese Gruppe stellt rund 55 % des Kundenbestands.
