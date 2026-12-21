@@ -1,10 +1,16 @@
 # Kundenabwanderung und Umsatzrisiken im Telekommunikationsmarkt
 
-[Management Summary](reports/Management-Summary.md) · [Dashboard-Vorschau](dashboard/Kundenbindung.svg) · [Kundendauer](reports/kundendauer.md) · [Rückgewinnung](reports/rueckgewinnung.md)
+[Management Summary](reports/Management-Summary.md) · [Power BI herunterladen (.pbix)](https://github.com/MartinSchulte-Analytics/customer-churn-revenue-intelligence/raw/refs/heads/main/dashboard/Kundenbindung.pbix) · [Kundendauer](reports/kundendauer.md) · [Rückgewinnung](reports/rueckgewinnung.md)
 
 **Welche Kundengruppe sollte der Vertrieb für einen ersten Kundenbindungstest auswählen?**
 
 Von 7.043 Kunden sind 1.869 als abgewandert gekennzeichnet (26,54 %). Auf monatlich kündbare Verträge entfallen 1.655 dieser Fälle (88,55 %). Diese Gruppe stellt rund 55 % des Kundenbestands.
+
+## Interaktiver Power-BI-Bericht
+
+![Screenshot aus Power BI Desktop mit Abwanderungsquoten nach Vertrag und Kundendauer](dashboard/Kundenbindung.jpg)
+
+[Bericht herunterladen](https://github.com/MartinSchulte-Analytics/customer-churn-revenue-intelligence/raw/refs/heads/main/dashboard/Kundenbindung.pbix) und in Power BI Desktop öffnen. Die Datei enthält die zwölf Kundensegmente. Mit dem Filter unten rechts lässt sich die Kundendauer auswählen. Die Kennzahlen und Diagramme passen sich der Auswahl an.
 
 ## Abwanderung nach Vertragsart
 
